@@ -1,0 +1,25 @@
+# Recommended Python version: 3.11
+# Install with: python -m pip install -r requirements.txt
+
+# Deep learning
+tensorflow>=2.16,<2.22
+
+# Image processing
+opencv-python>=4.9,<5
+Pillow>=10,<13
+
+# Numerical and tabular data
+numpy>=1.26,<3
+pandas>=2.2,<3.1
+
+# Model evaluation
+scikit-learn>=1.4,<2
+
+# Visualization
+matplotlib>=3.8,<4
+
+# Web application
+streamlit>=1.32,<2
+
+# Dataset download
+requests>=2.31,<3
