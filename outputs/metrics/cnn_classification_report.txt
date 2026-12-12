@@ -1,14 +1,14 @@
                        precision    recall  f1-score   support
 
-             Basophil     0.4257    0.7746    0.5494       244
-           Eosinophil     0.7420    1.0000    0.8519       624
-         Erythroblast     1.0000    0.7267    0.8417       311
-Immature granulocytes     0.7969    0.2642    0.3969       579
-           Lymphocyte     0.8403    0.9959    0.9115       243
-             Monocyte     0.8358    0.7887    0.8116       284
-           Neutrophil     0.8505    0.8453    0.8479       666
-             Platelet     0.9360    0.9957    0.9649       470
+             Basophil     0.9662    0.9385    0.9522       244
+           Eosinophil     0.9967    0.9679    0.9821       624
+         Erythroblast     0.9967    0.9775    0.9870       311
+Immature granulocytes     0.8820    0.9551    0.9171       579
+           Lymphocyte     0.9957    0.9424    0.9683       243
+             Monocyte     0.9593    0.9120    0.9350       284
+           Neutrophil     0.9541    0.9685    0.9613       666
+             Platelet     1.0000    1.0000    1.0000       470
 
-             accuracy                         0.7860      3421
-            macro avg     0.8034    0.7989    0.7720      3421
-         weighted avg     0.8147    0.7860    0.7680      3421
+             accuracy                         0.9626      3421
+            macro avg     0.9688    0.9577    0.9629      3421
+         weighted avg     0.9641    0.9626    0.9629      3421
